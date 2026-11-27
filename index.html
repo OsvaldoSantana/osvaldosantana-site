@@ -187,7 +187,7 @@ figure{margin:0}
 .sobre{display:grid;grid-template-columns:220px minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
 @media (max-width:700px){.sobre{grid-template-columns:minmax(0,1fr)}}
 .retrato{aspect-ratio:1;background:var(--tinta);display:grid;place-items:center;color:#fff;font:700 4rem/1 "Barlow SC",sans-serif;border:2px solid var(--tinta);outline:2px solid var(--tinta);outline-offset:6px;max-width:220px}
-.retrato img{width:100%;height:100%;object-fit:cover}
+.retrato img{width:100%;height:100%;object-fit:cover;object-position:60% 40%;display:block}
 @media (max-width:700px){.retrato{max-width:140px;font-size:2.75rem}}
 .sobre p{max-width:62ch}.sobre p+p{margin-top:14px}
 
@@ -381,7 +381,7 @@ footer a{color:#D5DFEA}
 
 <section id="sobre" class="secao-borda">
  <div class="miolo sobre">
-  <div class="retrato" aria-hidden="true">OS</div>
+  <div class="retrato"><img src="img/osvaldo.jpg" alt="Osvaldo Santana, engenheiro civil, em obra em Goiânia" width="220" height="220" loading="lazy" decoding="async"></div>
   <div>
    <h2 style="margin-bottom:18px">Quem assina o laudo</h2>
    <p>Sou Osvaldo Santana, engenheiro civil formado pela PUC Goiás em 2019 e registrado no CREA-GO sob o número 1018383425D-GO. Trabalho há mais de sete anos com planejamento de obras e já atuei com avaliação de imóveis.</p>
