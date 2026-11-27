@@ -18,7 +18,7 @@
 <link rel="preload" href="fonts/barlow-semi-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"Osvaldo Santana — Engenharia de Avaliações","url":"https://www.osvaldosantana.eng.br/","image":"https://www.osvaldosantana.eng.br/img/icone-512.png","telephone":"+55-62-99199-5620","email":"osvaldojr.contato@gmail.com","description":"Laudos de avaliação de imóveis urbanos conforme a NBR 14653-2, com vistoria e ART.","areaServed":[{"@type":"City","name":"Goiânia"},{"@type":"City","name":"Aparecida de Goiânia"},{"@type":"City","name":"Senador Canedo"},{"@type":"City","name":"Trindade"},{"@type":"City","name":"Goianira"}],"founder":{"@type":"Person","name":"Osvaldo Santana da Silva Junior","jobTitle":"Engenheiro civil","hasCredential":{"@type":"EducationalOccupationalCredential","credentialCategory":"Registro profissional","recognizedBy":{"@type":"Organization","name":"CREA-GO"},"identifier":"1018383425D-GO"}}}
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Osvaldo Santana — Engenharia de Avaliações","url":"https://www.osvaldosantana.eng.br/","image":"https://www.osvaldosantana.eng.br/img/icone-512.png","telephone":"+55-62-99199-5620","email":"osvaldojr.contato@gmail.com","description":"Laudos de avaliação de imóveis urbanos conforme a NBR 14653-2, com vistoria e ART.","priceRange":"R$ 1.500 – R$ 2.500","areaServed":[{"@type":"City","name":"Goiânia"},{"@type":"City","name":"Aparecida de Goiânia"},{"@type":"City","name":"Senador Canedo"},{"@type":"City","name":"Trindade"},{"@type":"City","name":"Goianira"}],"founder":{"@type":"Person","name":"Osvaldo Santana da Silva Junior","jobTitle":"Engenheiro civil","hasCredential":{"@type":"EducationalOccupationalCredential","credentialCategory":"Registro profissional","recognizedBy":{"@type":"Organization","name":"CREA-GO"},"identifier":"1018383425D-GO"}}}
 </script>
 <style>
 @font-face{font-family:Barlow;font-weight:400;font-display:swap;src:url(fonts/barlow-latin-400-normal.woff2) format("woff2")}
@@ -150,6 +150,12 @@ figure{margin:0}
 .g-fora{fill:#fff;stroke:#5A6776;stroke-width:2}
 .g-adotado{stroke:#142F52;stroke-width:2}
 .g-quebra{stroke:#5A6776;stroke-width:1.5;fill:none}
+.precos{width:100%;border-collapse:collapse;border-top:2px solid var(--tinta)}
+.precos th,.precos td{padding:14px 0;border-bottom:1px solid var(--linha);text-align:left;vertical-align:top}
+.precos th{font-weight:400;padding-right:18px}
+.precos td{font:700 1.375rem/1.2 "Barlow SC",sans-serif;color:var(--tinta);text-align:right;white-space:nowrap}
+.precos small{display:block;color:var(--apagado);font-size:.9375rem}
+.preco{margin-top:14px;padding:12px 14px;background:var(--papel);border:1px solid var(--linha)}
 .ficha{margin:0;display:grid;grid-template-columns:auto 1fr;border-top:2px solid var(--tinta)}
 .ficha dt,.ficha dd{margin:0;padding:12px 0;border-bottom:1px solid var(--linha)}
 .ficha dt{color:var(--apagado);padding-right:18px}
@@ -206,6 +212,7 @@ footer a{color:#D5DFEA}
    <nav aria-label="Seções">
     <a href="#triagem">Qual documento</a>
     <a href="#exemplo">Laudo de exemplo</a>
+    <a href="#precos">Preços</a>
     <a href="#etapas">Como funciona</a>
     <a href="#contato">Contato</a>
    </nav>
@@ -228,6 +235,7 @@ footer a{color:#D5DFEA}
      <tr><th scope="row">Registro</th><td>CREA-GO 1018383425D-GO</td></tr>
      <tr><th scope="row">Norma</th><td>ABNT NBR 14653-2, imóveis urbanos</td></tr>
      <tr><th scope="row">Responsabilidade</th><td>ART registrada antes de começar</td></tr>
+     <tr><th scope="row">Honorários</th><td>A partir de R$ 1.500, com ART e deslocamento</td></tr>
      <tr><th scope="row">Atendimento</th><td>Goiânia, Aparecida de Goiânia, Senador Canedo, Trindade e Goianira</td></tr>
     </table>
    </aside>
@@ -314,6 +322,24 @@ footer a{color:#D5DFEA}
  </div>
 </section>
 
+<section id="precos" class="secao-borda">
+ <div class="miolo par">
+  <div>
+   <h2>Quanto custa</h2>
+   <p>Preço fechado, informado antes de qualquer pagamento. Inclui vistoria, pesquisa de mercado, memória de cálculo, ART e o deslocamento em Goiânia, Aparecida de Goiânia, Senador Canedo, Trindade e Goianira.</p>
+   <p>Entrega em até 10 dias após a vistoria, com vistorias também aos sábados. Pagamento por Pix ou transferência: 50% para agendar a vistoria e 50% na entrega do laudo.</p>
+  </div>
+  <table class="precos">
+   <caption class="pular">Tabela de honorários</caption>
+   <tr><th scope="row">Apartamento, casa ou terreno urbano<small>até 200 m²</small></th><td>R$ 1.500</td></tr>
+   <tr><th scope="row">Sala, loja ou galpão<small>até 500 m²</small></th><td>R$ 2.500</td></tr>
+   <tr><th scope="row">Outro imóvel no mesmo inventário ou partilha</th><td>−20%</td></tr>
+   <tr><th scope="row">Vistoria cautelar de vizinhança<small>por imóvel vistoriado</small></th><td>R$ 1.200</td></tr>
+   <tr><th scope="row">Imóvel maior, fora das 5 cidades ou atípico</th><td>Sob consulta</td></tr>
+  </table>
+ </div>
+</section>
+
 <section id="etapas" class="secao-borda">
  <div class="miolo">
   <div class="cabeca">
@@ -322,10 +348,10 @@ footer a{color:#D5DFEA}
   </div>
   <ol class="etapas">
    <li><h3>Orçamento</h3><p>Você conta a finalidade, o tipo e o endereço do imóvel. Eu respondo com valor e prazo.</p></li>
-   <li><h3>Sinal e ART</h3><p>Com o sinal pago, registro a ART no CREA-GO antes de começar, como manda o Confea.</p></li>
+   <li><h3>Sinal e ART</h3><p>Com o sinal de 50% pago, registro a ART no CREA-GO antes de começar, como manda o Confea.</p></li>
    <li><h3>Vistoria</h3><p>Visito o imóvel em horário combinado, com medição e fotos de cada ambiente.</p></li>
    <li><h3>Pesquisa e cálculo</h3><p>Levanto imóveis comparáveis, trato os dados e deixo a memória de cálculo no laudo.</p></li>
-   <li><h3>Entrega</h3><p>Laudo em PDF com assinatura digital e a ART. O saldo é pago na entrega.</p></li>
+   <li><h3>Entrega</h3><p>Laudo em PDF com assinatura digital e a ART. O saldo de 50% é pago na entrega.</p></li>
   </ol>
  </div>
 </section>
@@ -429,6 +455,8 @@ footer a{color:#D5DFEA}
       corpo.innerHTML=h;return;
     }
     if(F.aviso)h+='<p class="aviso">'+esc(F.aviso)+'</p>';
+    var preco=f==='obra'?'R$ 1.200 por imóvel vistoriado':(t==='comercial'?'R$ 2.500':(t?'R$ 1.500':'a partir de R$ 1.500'));
+    h+='<p class="preco">Honorários: <strong>'+preco+'</strong>, com vistoria, ART e deslocamento nas 5 cidades.'+(f==='inventario'||f==='partilha'?' Outro imóvel no mesmo processo sai com 20% de desconto.':'')+'</p>';
     if(t&&f!=='obra'&&PRECISO[t]){h+='<p>Para começar, vou precisar de:</p><ul>'+PRECISO[t].map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>'}
     if(c==='outra')h+='<p class="aviso">Atendo cinco cidades da região metropolitana. Em outra cidade o deslocamento entra no orçamento; me chame para ver se dá.</p>';
     var msg='Olá, Osvaldo. Vim pelo site. Preciso de '+(f==='obra'?'uma vistoria cautelar de vizinhança':'um laudo de avaliação')+' para '+F.rotulo+'.';
